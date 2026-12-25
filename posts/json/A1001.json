@@ -1,0 +1,43 @@
+{
+  "orgCode": "A1001",
+  "organisationName": "Good Business Lab",
+  "vacancies": [
+    {
+    "code": "GBL-1001",
+    "entryDate": "2026-12-21",
+    "designation": "Design Consultant (Remote)",
+    "organisationName": "Good Business Lab",
+    "location": "Remote, Work From Home",
+    "experience": "Fresher",
+    "salary": "₹25k per month",
+    "jobType": "Full Time - For 3 months",
+    "closingDate": "2027-02-20",
+    "address": "Those who have completed their graduation in 2025 or will be graduating in 2026 are Eligible. Duration of Engagement: 3 months",
+    "city": "Remote",
+    "state": "Remote",
+    "contactPerson": "Hiring Manager",
+    "email": "recruitment@goodbusinesslab.org",
+    "phone": "+91-11-45757575",
+    "website": "gblhr.bamboohr.com/careers/224"
+  },
+  {
+    "code": "GBL-1002",
+    "entryDate": "2026-12-21",
+    "designation": "Senior Associate – Digital Marketing & Communications",
+    "organisationName": "Good Business Lab",
+    "location": "Remote, Work From Home",
+    "experience": "Experienced",
+    "salary": "No Disclosed",
+    "jobType": "Full Time",
+    "closingDate": "2027-02-20",
+    "address": "F-88, Okhla Industrial Area, Phase I",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "contactPerson": "Hiring Manager",
+    "email": "recruitment@goodbusinesslab.org",
+    "phone": "+91-11-45757575",
+    "website": "goodbusinesslab.org/team#careers"
+    }
+
+  ]
+}
